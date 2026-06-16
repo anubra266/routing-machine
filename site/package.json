@@ -20,7 +20,7 @@
 		"prettier-plugin-ripple": "^0.2.29",
 		"routing-machine": "workspace:*",
 		"typescript": "^5.9.2",
-		"vite": "^7.1.4",
+		"vite": "^7.3.5",
 		"vite-plugin-ripple": "^0.2.29",
 		"zag-ripple": "latest"
 	},
